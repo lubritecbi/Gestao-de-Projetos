@@ -175,7 +175,7 @@ jobs:
       # Roda mesmo se a cópia dos anexos falhar: o backup do banco nunca se perde por causa dela.
       - name: Guardar backup (30 dias)
         if: ${{ !cancelled() }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: backup-supabase-${{ github.run_number }}
           path: saida/*.gpg
